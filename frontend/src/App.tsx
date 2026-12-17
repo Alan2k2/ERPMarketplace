@@ -15,6 +15,7 @@ import {
   Cpu,
   Crown,
   Database,
+  Download,
   Eye,
   EyeOff,
   Factory,
@@ -30,6 +31,7 @@ import {
   LayoutDashboard,
   LogOut,
   Megaphone,
+  Menu,
   Monitor,
   Moon,
   Package,
@@ -54,6 +56,7 @@ import {
   Users,
   Wallet,
   Wrench,
+  X,
   Zap,
 } from 'lucide-react';
 import { ApiError, apiRequest, setMemoryToken } from './lib/api';
@@ -314,6 +317,43 @@ export default function App() {
     };
   }, [activeTenantId]);
 
+  const [mobileNavOpen, setMobileNavOpen] = useState(false);
+  const [deferredInstallPrompt, setDeferredInstallPrompt] = useState<{ prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> } | null>(null);
+  const [isPwaInstalled, setIsPwaInstalled] = useState(() =>
+    typeof window !== 'undefined' && window.matchMedia?.('(display-mode: standalone)').matches
+  );
+
+  useEffect(() => {
+    setMobileNavOpen(false);
+  }, [activeView]);
+
+  useEffect(() => {
+    const onBeforeInstall = (e: Event) => {
+      e.preventDefault();
+      setDeferredInstallPrompt(e as unknown as { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> });
+    };
+    const onInstalled = () => {
+      setIsPwaInstalled(true);
+      setDeferredInstallPrompt(null);
+      setNotice('Boltoni ERP Marketplace installed as an app!');
+    };
+    window.addEventListener('beforeinstallprompt', onBeforeInstall);
+    window.addEventListener('appinstalled', onInstalled);
+    return () => {
+      window.removeEventListener('beforeinstallprompt', onBeforeInstall);
+      window.removeEventListener('appinstalled', onInstalled);
+    };
+  }, []);
+
+  async function handleInstallPwa() {
+    if (!deferredInstallPrompt) return;
+    await deferredInstallPrompt.prompt();
+    const choice = await deferredInstallPrompt.userChoice;
+    if (choice.outcome === 'accepted') {
+      setDeferredInstallPrompt(null);
+    }
+  }
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
@@ -321,6 +361,7 @@ export default function App() {
         setCmdOpen((v) => !v);
       } else if (e.key === 'Escape') {
         setCmdOpen(false);
+        setMobileNavOpen(false);
       }
     };
     window.addEventListener('keydown', onKey);
@@ -930,14 +971,20 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <aside className="sidebar">
+      <div className={`sidebar-backdrop ${mobileNavOpen ? 'open' : ''}`} onClick={() => setMobileNavOpen(false)} />
+      <aside className={`sidebar ${mobileNavOpen ? 'open' : ''}`}>
         <div className="brand">
-          <div className="brand-logo-box">
-            <img
-              src={brand?.logo_url || 'https://boltoni.com/images/logo/boltonilogo-01.svg'}
-              alt={brand?.brand_name || 'Boltoni ERP Marketplace'}
-              style={{ height: 32, maxWidth: '100%', objectFit: 'contain' }}
-            />
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8, width: '100%' }}>
+            <div className="brand-logo-box" style={{ flex: 1 }}>
+              <img
+                src={brand?.logo_url || 'https://boltoni.com/images/logo/boltonilogo-01.svg'}
+                alt={brand?.brand_name || 'Boltoni ERP Marketplace'}
+                style={{ height: 32, maxWidth: '100%', objectFit: 'contain' }}
+              />
+            </div>
+            <button type="button" className="sidebar-close-btn" aria-label="Close navigation menu" onClick={() => setMobileNavOpen(false)}>
+              <X size={16} />
+            </button>
           </div>
           <div style={{ paddingLeft: 2 }}>
             <div className="brand-eyebrow">{brand?.brand_name || 'Boltoni ERP'}</div>
@@ -1018,16 +1065,24 @@ export default function App() {
 
       <div className="main-area">
         <header className="topbar">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+          <div className="topbar-left" style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <button type="button" className="mobile-menu-btn" aria-label="Open navigation menu" onClick={() => setMobileNavOpen(true)}>
+              <Menu size={18} />
+            </button>
             <button className="search-trigger" onClick={() => setCmdOpen(true)}>
-              <span style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <Search size={14} /> Search {allModules150.length || 600} ERP modules...
+              <span style={{ display: 'flex', alignItems: 'center', gap: 8, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                <Search size={14} style={{ flexShrink: 0 }} /> Search {allModules150.length || 600} ERP modules...
               </span>
               <span className="kbd">Ctrl K</span>
             </button>
           </div>
 
           <div className="topbar-controls">
+            {deferredInstallPrompt && !isPwaInstalled && (
+              <button type="button" className="btn btn-primary" onClick={handleInstallPwa} title="Install Boltoni ERP as a standalone app">
+                <Download size={14} /> <span className="hide-mobile">Install App</span>
+              </button>
+            )}
             <div style={{ position: 'relative' }}>
               <button className="btn btn-teal" onClick={() => setQuickCreateOpen((v) => !v)}>
                 + Quick Create
@@ -1059,8 +1114,8 @@ export default function App() {
                 </div>
               )}
             </div>
-            <button className="btn btn-outline" onClick={() => dispatchOutbox.mutate()} disabled={dispatchOutbox.isPending}>
-              <Zap size={14} color="var(--brand-red)" /> Sync Bus
+            <button className="btn btn-outline" onClick={() => dispatchOutbox.mutate()} disabled={dispatchOutbox.isPending} title="Sync Outbox Event Bus">
+              <Zap size={14} color="var(--brand-red)" /> <span className="hide-mobile">Sync Bus</span>
             </button>
             <button className="btn btn-outline bell-btn" title="Notifications & Live ERP Alerts" onClick={() => setNotifOpen(true)}>
               <Bell size={15} />
