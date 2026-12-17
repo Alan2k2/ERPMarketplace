@@ -1,0 +1,22 @@
+{
+    "name": "nubicus/assets",
+    "description": "Nubicus Modular ERP Enterprise Assets, Governance (GRC), Workflow & Executive BI Package.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "nubicus/platform-core": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nubicus\\Assets\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Nubicus\\Assets\\Infrastructure\\Providers\\AssetsServiceProvider"
+            ]
+        }
+    }
+}

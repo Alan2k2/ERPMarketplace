@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/fieldservice",
+    "description": "Field Service Dispatch, Technician Scheduling, AMC Contracts, and Warranties.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\FieldService\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\FieldService\\Infrastructure\\Providers\\FieldServiceProvider"] } }
+}

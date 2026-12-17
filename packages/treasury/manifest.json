@@ -1,0 +1,12 @@
+{
+    "id": "treasury",
+    "name": "Banking & Treasury",
+    "version": "1.0.0",
+    "sku": "APP-TREASURY-V1",
+    "description": "Bank accounts, cashflow reconciliation, expense claims & reimbursements, and corporate budget controls.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["treasury.bank.v1", "treasury.expense.approved.v1"],
+    "optionalIntegrations": ["accounting"],
+    "entry": "/apps/treasury",
+    "permissions": ["treasury.view", "treasury.manage"]
+}

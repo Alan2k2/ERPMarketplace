@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/recruitment",
+    "description": "Recruitment ATS, Applicant Pipeline, Performance OKRs, and Learning LMS.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Recruitment\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Recruitment\\Infrastructure\\Providers\\RecruitmentServiceProvider"] } }
+}

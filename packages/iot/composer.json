@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/iot",
+    "description": "Industrial IoT Connected Device Fleet, Real-Time Sensor Telemetry, and Threshold Alert Monitoring.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Iot\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Iot\\Infrastructure\\Providers\\IotServiceProvider"] } }
+}

@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/construction",
+    "description": "Construction & EPC Operations: Sites, Bill of Quantities (BOQ), Daily Progress Reports (DPR), and Engineering RFIs.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Construction\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Construction\\Infrastructure\\Providers\\ConstructionServiceProvider"] } }
+}

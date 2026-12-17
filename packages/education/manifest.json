@@ -1,0 +1,12 @@
+{
+    "id": "education",
+    "name": "Education & Campus SIS",
+    "version": "1.0.0",
+    "sku": "APP-EDUCATION-SIS-V1",
+    "description": "Academic & campus ERP: student admissions & GPA directory, course catalog & enrollment, and tuition fee billing.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["education.students.v1", "education.courses.v1", "education.fees.v1"],
+    "optionalIntegrations": ["accounting", "billing", "hrms", "library"],
+    "entry": "/apps/education",
+    "permissions": ["education.view", "education.manage"]
+}

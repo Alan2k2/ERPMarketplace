@@ -1,0 +1,12 @@
+{
+    "id": "recruitment",
+    "name": "Recruitment & LMS",
+    "version": "1.0.0",
+    "sku": "APP-RECRUITMENT-V1",
+    "description": "Vacancies, Applicant Tracking System (ATS), offer workflow, performance OKRs, and Learning Management (LMS).",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["recruitment.ats.v1", "learning.lms.v1"],
+    "optionalIntegrations": ["hrms"],
+    "entry": "/apps/recruitment",
+    "permissions": ["recruitment.view", "recruitment.manage"]
+}

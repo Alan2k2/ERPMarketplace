@@ -1,0 +1,12 @@
+{
+    "id": "construction",
+    "name": "Construction, BOQ & Site DPR",
+    "version": "1.0.0",
+    "sku": "APP-CONSTRUCTION-V1",
+    "description": "End-to-end construction site management, Bill of Quantities (BOQ) cost estimation vs. actuals, Daily Progress Reports (DPR), and Engineering RFIs.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["construction.sites.v1", "construction.boq.v1", "construction.dpr.v1", "construction.rfi.v1"],
+    "optionalIntegrations": ["projects", "accounting", "procurement", "subcontract", "ehs"],
+    "entry": "/apps/construction",
+    "permissions": ["construction.view", "construction.manage"]
+}

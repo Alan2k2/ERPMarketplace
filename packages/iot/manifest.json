@@ -1,0 +1,12 @@
+{
+    "id": "iot",
+    "name": "IoT & Device Telemetry",
+    "version": "1.0.0",
+    "sku": "APP-IOT-V1",
+    "description": "Connected factory and warehouse IoT sensor fleet registry, live telemetry ingestion, and anomaly alert tracking.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["iot.devices.v1", "iot.telemetry.v1"],
+    "optionalIntegrations": ["manufacturing", "assets", "facility"],
+    "entry": "/apps/iot",
+    "permissions": ["iot.view", "iot.manage"]
+}

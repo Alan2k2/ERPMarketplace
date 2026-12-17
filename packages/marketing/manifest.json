@@ -1,0 +1,12 @@
+{
+    "id": "marketing",
+    "name": "Marketing & Surveys",
+    "version": "1.0.0",
+    "sku": "APP-MARKETING-V1",
+    "description": "Omnichannel marketing campaigns, lead attribution budgets, and customer satisfaction / NPS feedback.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["marketing.campaigns.v1", "marketing.surveys.v1"],
+    "optionalIntegrations": ["crm"],
+    "entry": "/apps/marketing",
+    "permissions": ["marketing.view", "marketing.manage"]
+}

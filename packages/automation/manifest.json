@@ -1,0 +1,12 @@
+{
+    "id": "automation",
+    "name": "AI Assistant & Webhooks",
+    "version": "1.0.0",
+    "sku": "APP-AI-AUTOMATION-V1",
+    "description": "Authorized natural-language ERP query assistant, outbound signed webhooks, and event-driven process automation rules.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["ai.assistant.v1", "integration.webhooks.v1", "automation.rules.v1"],
+    "optionalIntegrations": ["platform-core"],
+    "entry": "/apps/automation",
+    "permissions": ["automation.view", "automation.manage"]
+}

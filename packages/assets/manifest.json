@@ -1,0 +1,26 @@
+{
+    "id": "assets",
+    "name": "Assets, GRC & BI",
+    "version": "1.0.0",
+    "sku": "APP-ASSETS-GRC-V1",
+    "description": "Enterprise asset register, depreciation posting, compliance/risk register, workflow rules, and executive BI KPIs.",
+    "requires": {
+        "platform-core": "^1.0"
+    },
+    "provides": [
+        "assets.depreciation.posted.v1",
+        "governance.compliance.v1",
+        "bi.summary.v1"
+    ],
+    "optionalIntegrations": [
+        "accounting"
+    ],
+    "entry": "/apps/assets",
+    "permissions": [
+        "assets.view",
+        "assets.manage",
+        "assets.depreciation.post",
+        "governance.manage",
+        "bi.view"
+    ]
+}

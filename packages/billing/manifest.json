@@ -1,0 +1,12 @@
+{
+    "id": "billing",
+    "name": "Billing & Usage Metering",
+    "version": "1.0.0",
+    "sku": "APP-BILLING-V1",
+    "description": "Recurring subscription billing plans, usage-based consumption metering, and automated invoice charge tracking.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["billing.plans.v1", "billing.metering.v1"],
+    "optionalIntegrations": ["accounting", "ecommerce", "crm"],
+    "entry": "/apps/billing",
+    "permissions": ["billing.view", "billing.manage"]
+}

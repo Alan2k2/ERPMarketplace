@@ -1,0 +1,22 @@
+{
+    "name": "nubicus/projects",
+    "description": "Nubicus Modular ERP Projects & Service Package: projects, tasks, billable timesheets with billing outbox events, and helpdesk SLA ticketing.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "nubicus/platform-core": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nubicus\\Projects\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Nubicus\\Projects\\Infrastructure\\Providers\\ProjectsServiceProvider"
+            ]
+        }
+    }
+}

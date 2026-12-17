@@ -1,0 +1,25 @@
+{
+    "id": "inventory",
+    "name": "Inventory & Procurement",
+    "version": "1.0.0",
+    "sku": "APP-INVENTORY-V1",
+    "description": "SKU master, warehouse bins, authoritative stock movement ledger, live balances, and purchase order goods receipt.",
+    "requires": {
+        "platform-core": "^1.0"
+    },
+    "provides": [
+        "inventory.stock.move.v1",
+        "inventory.goods.received.v1"
+    ],
+    "optionalIntegrations": [
+        "accounting",
+        "crm"
+    ],
+    "entry": "/apps/inventory",
+    "permissions": [
+        "inventory.view",
+        "inventory.item.manage",
+        "inventory.stock.move",
+        "inventory.procurement.manage"
+    ]
+}

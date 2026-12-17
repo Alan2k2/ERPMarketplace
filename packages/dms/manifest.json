@@ -1,0 +1,12 @@
+{
+    "id": "dms",
+    "name": "Documents & E-Sign (DMS)",
+    "version": "1.0.0",
+    "sku": "APP-DMS-ESIGN-V1",
+    "description": "Versioned document vault, folder & classification controls, digital signature requests, and company calendar.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["dms.vault.v1", "dms.signature.v1"],
+    "optionalIntegrations": ["platform-core"],
+    "entry": "/apps/dms",
+    "permissions": ["dms.view", "dms.manage"]
+}

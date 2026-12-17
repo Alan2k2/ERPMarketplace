@@ -1,0 +1,12 @@
+{
+    "id": "printing",
+    "name": "Printing, Pre-Press & Packaging",
+    "version": "1.0.0",
+    "sku": "APP-PRINTING-V1",
+    "description": "Commercial offset, digital, flexo & wide-format printing ERP: instant cost estimator, pre-press artwork proofing, press floor job tickets, waste tracking, and paper/ink substrate inventory.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["printing.estimates.v1", "printing.jobs.v1", "printing.proofs.v1", "printing.substrates.v1"],
+    "optionalIntegrations": ["inventory", "manufacturing", "crm", "accounting", "ecommerce"],
+    "entry": "/apps/printing",
+    "permissions": ["printing.view", "printing.manage"]
+}

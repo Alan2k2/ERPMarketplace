@@ -1,0 +1,22 @@
+{
+    "name": "nubicus/manufacturing",
+    "description": "Nubicus Modular ERP Manufacturing Package: Bill of Materials (BOM), Work Orders, and Quality Management (QMS).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "nubicus/platform-core": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nubicus\\Manufacturing\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Nubicus\\Manufacturing\\Infrastructure\\Providers\\ManufacturingServiceProvider"
+            ]
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "id": "itsm",
+    "name": "ITSM & IT Assets (CMDB)",
+    "version": "1.0.0",
+    "sku": "APP-ITSM-CMDB-V1",
+    "description": "IT change management with CAB approvals, incident response, and hardware/software license CMDB.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["itsm.changes.v1", "itsm.cmdb.v1"],
+    "optionalIntegrations": ["assets", "projects"],
+    "entry": "/apps/itsm",
+    "permissions": ["itsm.view", "itsm.manage"]
+}

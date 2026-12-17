@@ -1,0 +1,12 @@
+{
+    "id": "plm",
+    "name": "Product Lifecycle (PLM)",
+    "version": "1.0.0",
+    "sku": "APP-PLM-V1",
+    "description": "R&D product stage-gate lifecycle, hardware/software revision control, and Engineering Change Orders (ECO).",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["plm.products.v1", "plm.eco.v1"],
+    "optionalIntegrations": ["manufacturing", "qms", "dms"],
+    "entry": "/apps/plm",
+    "permissions": ["plm.view", "plm.manage"]
+}

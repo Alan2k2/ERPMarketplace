@@ -1,0 +1,12 @@
+{
+    "id": "legal",
+    "name": "Legal & Contracts",
+    "version": "1.0.0",
+    "sku": "APP-LEGAL-CONTRACTS-V1",
+    "description": "Corporate contract lifecycle, renewal tracking, legal cases & notices, and insurance policy management.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["legal.contracts.v1", "legal.cases.v1"],
+    "optionalIntegrations": ["crm", "dms"],
+    "entry": "/apps/legal",
+    "permissions": ["legal.view", "legal.manage"]
+}

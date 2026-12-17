@@ -1,0 +1,22 @@
+{
+    "id": "platform-core",
+    "name": "Platform Core",
+    "version": "1.0.0",
+    "sku": "CORE-PLATFORM-V1",
+    "description": "Shared identity, tenant workspace, companies, RBAC, marketplace lifecycle, outbox/inbox, and audit trail.",
+    "requires": {},
+    "provides": [
+        "platform.tenancy.v1",
+        "platform.rbac.v1",
+        "platform.outbox.v1",
+        "platform.audit.v1"
+    ],
+    "optionalIntegrations": [],
+    "entry": "/workspace",
+    "permissions": [
+        "platform.workspace.manage",
+        "platform.apps.manage",
+        "platform.roles.manage",
+        "platform.audit.view"
+    ]
+}

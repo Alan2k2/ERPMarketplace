@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/consultancy",
+    "description": "Consultancy & Professional Services Automation (PSA): Client Engagements/SOW, Consultant Utilization & Bench, Milestones, RFP Proposals, and Billable Disbursements.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Consultancy\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Consultancy\\Infrastructure\\Providers\\ConsultancyServiceProvider"] } }
+}

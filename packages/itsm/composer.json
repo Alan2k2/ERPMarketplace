@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/itsm",
+    "description": "IT Service Management (ITSM), Change Requests, and Software/Hardware CMDB.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Itsm\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Itsm\\Infrastructure\\Providers\\ItsmServiceProvider"] } }
+}

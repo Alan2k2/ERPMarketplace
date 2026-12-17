@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/plm",
+    "description": "Product Lifecycle Management (PLM), R&D Stage-Gates, Revisions, and Engineering Change Orders (ECO).",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Plm\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Plm\\Infrastructure\\Providers\\PlmServiceProvider"] } }
+}

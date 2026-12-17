@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/billing",
+    "description": "Recurring Billing Plans, Usage Metering, and Automated Subscription Charge Calculation.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Billing\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Billing\\Infrastructure\\Providers\\BillingServiceProvider"] } }
+}

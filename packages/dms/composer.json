@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/dms",
+    "description": "Document Management System (DMS), Digital Signatures, and Enterprise Calendar.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Dms\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Dms\\Infrastructure\\Providers\\DmsServiceProvider"] } }
+}

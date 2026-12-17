@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/logistics",
+    "description": "Fleet Management, Transportation (TMS), Shipment Dispatch, and Proof of Delivery.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Logistics\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Logistics\\Infrastructure\\Providers\\LogisticsServiceProvider"] } }
+}

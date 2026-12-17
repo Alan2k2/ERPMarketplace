@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/travel",
+    "description": "Corporate Travel Desk, Trip Authorization Requests, and Per-Diem Expense Tracking.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Travel\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Travel\\Infrastructure\\Providers\\TravelServiceProvider"] } }
+}

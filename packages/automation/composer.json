@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/automation",
+    "description": "Authorized AI ERP Assistant, Outbound Webhooks, and Process Automation Rules.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Automation\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Automation\\Infrastructure\\Providers\\AutomationServiceProvider"] } }
+}

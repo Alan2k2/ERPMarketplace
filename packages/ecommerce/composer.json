@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/ecommerce",
+    "description": "E-Commerce Storefront, Online Orders, Recurring Subscriptions (MRR), and Loyalty Coupons.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Ecommerce\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Ecommerce\\Infrastructure\\Providers\\EcommerceServiceProvider"] } }
+}

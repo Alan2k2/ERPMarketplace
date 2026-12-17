@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/healthcare",
+    "description": "Hospital, Clinic & EMR ERP: Patient Registry, OPD Appointments, and Pharmacy Prescriptions.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Healthcare\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Healthcare\\Infrastructure\\Providers\\HealthcareServiceProvider"] } }
+}

@@ -1,0 +1,25 @@
+{
+    "id": "manufacturing",
+    "name": "Manufacturing & QMS",
+    "version": "1.0.0",
+    "sku": "APP-MANUFACTURING-V1",
+    "description": "Bill of Materials (BOM), shop-floor work orders, production costing, and quality inspections (QMS).",
+    "requires": {
+        "platform-core": "^1.0"
+    },
+    "provides": [
+        "manufacturing.bom.v1",
+        "manufacturing.work_order.completed.v1"
+    ],
+    "optionalIntegrations": [
+        "inventory",
+        "accounting"
+    ],
+    "entry": "/apps/manufacturing",
+    "permissions": [
+        "manufacturing.view",
+        "manufacturing.bom.manage",
+        "manufacturing.work_order.manage",
+        "manufacturing.qc.manage"
+    ]
+}

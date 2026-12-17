@@ -1,0 +1,22 @@
+{
+    "name": "nubicus/hrms",
+    "description": "Nubicus Modular ERP HRMS & Payroll Package: employees, attendance, leaves, and payroll run approval with transactional outbox events.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "nubicus/platform-core": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nubicus\\Hrms\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Nubicus\\Hrms\\Infrastructure\\Providers\\HrmsServiceProvider"
+            ]
+        }
+    }
+}

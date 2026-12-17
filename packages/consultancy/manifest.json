@@ -1,0 +1,12 @@
+{
+    "id": "consultancy",
+    "name": "Consultancy & Advisory (PSA)",
+    "version": "1.0.0",
+    "sku": "APP-CONSULTANCY-PSA-V1",
+    "description": "Professional Services Automation for consulting firms: client SOW engagements, consultant billable utilization & bench tracker, milestone sign-offs, RFP proposals, and client disbursements.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["consultancy.engagements.v1", "consultancy.utilization.v1", "consultancy.milestones.v1", "consultancy.proposals.v1"],
+    "optionalIntegrations": ["projects", "accounting", "billing", "crm", "travel", "hrms"],
+    "entry": "/apps/consultancy",
+    "permissions": ["consultancy.view", "consultancy.manage"]
+}

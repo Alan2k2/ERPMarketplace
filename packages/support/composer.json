@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/support",
+    "description": "Customer Success Health Scoring, Renewal Risk Management, and RMA Warranty Claims.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Support\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Support\\Infrastructure\\Providers\\SupportServiceProvider"] } }
+}

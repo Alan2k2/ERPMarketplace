@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/legal",
+    "description": "Legal Cases, Corporate Contracts, Renewals, and Insurance Policies.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Legal\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Legal\\Infrastructure\\Providers\\LegalServiceProvider"] } }
+}

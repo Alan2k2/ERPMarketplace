@@ -1,0 +1,24 @@
+{
+    "id": "crm",
+    "name": "CRM",
+    "version": "1.0.0",
+    "sku": "APP-CRM-V1",
+    "description": "Standalone contacts, lead management, and sales opportunity pipeline with optional Accounting integration.",
+    "requires": {
+        "platform-core": "^1.0"
+    },
+    "provides": [
+        "crm.contacts.v1",
+        "crm.deal.won.v1"
+    ],
+    "optionalIntegrations": [
+        "accounting"
+    ],
+    "entry": "/apps/crm",
+    "permissions": [
+        "crm.view",
+        "crm.contact.manage",
+        "crm.lead.manage",
+        "crm.deal.manage"
+    ]
+}

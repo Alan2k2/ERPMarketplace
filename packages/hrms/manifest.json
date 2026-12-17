@@ -1,0 +1,26 @@
+{
+    "id": "hrms",
+    "name": "HRMS & Payroll",
+    "version": "1.0.0",
+    "sku": "APP-HRMS-V1",
+    "description": "Employee directory, attendance tracking, leave approvals, and payroll run pilot with optional Accounting journal posting.",
+    "requires": {
+        "platform-core": "^1.0"
+    },
+    "provides": [
+        "hrms.employees.v1",
+        "payroll.run.approved.v1"
+    ],
+    "optionalIntegrations": [
+        "accounting"
+    ],
+    "entry": "/apps/hrms",
+    "permissions": [
+        "hrms.view",
+        "hrms.employee.manage",
+        "hrms.attendance.manage",
+        "hrms.leave.manage",
+        "hrms.payroll.run",
+        "hrms.payroll.approve"
+    ]
+}

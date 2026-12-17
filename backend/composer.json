@@ -1,0 +1,137 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The skeleton application for the Laravel framework.",
+    "keywords": ["laravel", "framework"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.17",
+        "laravel/sanctum": "^4.5",
+        "laravel/tinker": "^3.0",
+        "nubicus/accounting": "@dev",
+        "nubicus/agency": "@dev",
+        "nubicus/assets": "@dev",
+        "nubicus/automation": "@dev",
+        "nubicus/billing": "@dev",
+        "nubicus/construction": "@dev",
+        "nubicus/consultancy": "@dev",
+        "nubicus/crm": "@dev",
+        "nubicus/dms": "@dev",
+        "nubicus/ecommerce": "@dev",
+        "nubicus/education": "@dev",
+        "nubicus/ehs": "@dev",
+        "nubicus/facility": "@dev",
+        "nubicus/fieldservice": "@dev",
+        "nubicus/healthcare": "@dev",
+        "nubicus/hospitality": "@dev",
+        "nubicus/hrms": "@dev",
+        "nubicus/inventory": "@dev",
+        "nubicus/iot": "@dev",
+        "nubicus/itsm": "@dev",
+        "nubicus/itstudio": "@dev",
+        "nubicus/knowledge": "@dev",
+        "nubicus/legal": "@dev",
+        "nubicus/logistics": "@dev",
+        "nubicus/maintenance": "@dev",
+        "nubicus/manufacturing": "@dev",
+        "nubicus/marketing": "@dev",
+        "nubicus/platform-core": "@dev",
+        "nubicus/plm": "@dev",
+        "nubicus/printing": "@dev",
+        "nubicus/procurement": "@dev",
+        "nubicus/projects": "@dev",
+        "nubicus/qms": "@dev",
+        "nubicus/realestate": "@dev",
+        "nubicus/recruitment": "@dev",
+        "nubicus/risk": "@dev",
+        "nubicus/subcontract": "@dev",
+        "nubicus/support": "@dev",
+        "nubicus/travel": "@dev",
+        "nubicus/treasury": "@dev",
+        "nubicus/verticals": "@dev"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../packages/*",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "laravel/pail": "^1.2.5",
+        "laravel/pao": "^1.0.6",
+        "laravel/pint": "^1.27",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "phpunit/phpunit": "^12.5.12"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "setup": [
+            "composer install",
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\"",
+            "@php artisan key:generate",
+            "@php artisan migrate --force",
+            "npm install --ignore-scripts",
+            "npm run build"
+        ],
+        "dev": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php artisan dev"
+        ],
+        "test": [
+            "@php artisan config:clear --ansi @no_additional_args",
+            "@php artisan test"
+        ],
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi",
+            "@php -r \"file_exists('database/database.sqlite') || touch('database/database.sqlite');\"",
+            "@php artisan migrate --graceful --ansi"
+        ],
+        "pre-package-uninstall": [
+            "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

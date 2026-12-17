@@ -1,0 +1,12 @@
+{
+    "id": "knowledge",
+    "name": "Knowledge Base & Intranet",
+    "version": "1.0.0",
+    "sku": "APP-KNOWLEDGE-V1",
+    "description": "Versioned Standard Operating Procedures (SOPs), internal company wiki articles, and team intranet announcements.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["knowledge.wiki.v1", "knowledge.intranet.v1"],
+    "optionalIntegrations": ["hrms", "dms", "itsm"],
+    "entry": "/apps/knowledge",
+    "permissions": ["knowledge.view", "knowledge.manage"]
+}

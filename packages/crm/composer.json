@@ -1,0 +1,22 @@
+{
+    "name": "nubicus/crm",
+    "description": "Nubicus Modular ERP CRM Package: contacts, leads, and deal pipeline with optional event-driven accounting integration.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "nubicus/platform-core": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nubicus\\Crm\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Nubicus\\Crm\\Infrastructure\\Providers\\CrmServiceProvider"
+            ]
+        }
+    }
+}

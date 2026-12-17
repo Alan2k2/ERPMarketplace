@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/qms",
+    "description": "Quality Assurance, Non-Conformance Reports (NCR), CAPA, and Internal Audits.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Qms\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Qms\\Infrastructure\\Providers\\QmsServiceProvider"] } }
+}

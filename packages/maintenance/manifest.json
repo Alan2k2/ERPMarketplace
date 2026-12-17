@@ -1,0 +1,12 @@
+{
+    "id": "maintenance",
+    "name": "Plant Maintenance (CMMS)",
+    "version": "1.0.0",
+    "sku": "APP-CMMS-V1",
+    "description": "Industrial equipment registry, preventive & corrective maintenance work orders, and asset uptime tracking.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["cmms.equipment.v1", "cmms.workorders.v1"],
+    "optionalIntegrations": ["assets", "manufacturing", "iot"],
+    "entry": "/apps/maintenance",
+    "permissions": ["maintenance.view", "maintenance.manage"]
+}

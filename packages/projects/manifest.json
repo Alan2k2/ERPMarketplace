@@ -1,0 +1,25 @@
+{
+    "id": "projects",
+    "name": "Projects & Helpdesk",
+    "version": "1.0.0",
+    "sku": "APP-PROJECTS-V1",
+    "description": "Project delivery, tasks, billable timesheets with optional Accounting billing, and SLA helpdesk ticketing.",
+    "requires": {
+        "platform-core": "^1.0"
+    },
+    "provides": [
+        "projects.timesheet.approved.v1",
+        "service.ticket.v1"
+    ],
+    "optionalIntegrations": [
+        "accounting",
+        "crm"
+    ],
+    "entry": "/apps/projects",
+    "permissions": [
+        "projects.view",
+        "projects.manage",
+        "projects.timesheet.approve",
+        "projects.ticket.manage"
+    ]
+}

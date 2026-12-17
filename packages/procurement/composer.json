@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/procurement",
+    "description": "Strategic Procurement, Supplier Onboarding, Purchase Requisitions, and RFQ Tenders.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Procurement\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Procurement\\Infrastructure\\Providers\\ProcurementServiceProvider"] } }
+}

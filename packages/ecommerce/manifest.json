@@ -1,0 +1,12 @@
+{
+    "id": "ecommerce",
+    "name": "E-Commerce & Subscriptions",
+    "version": "1.0.0",
+    "sku": "APP-ECOMMERCE-V1",
+    "description": "Online storefront catalogue, customer orders, recurring SaaS/membership subscriptions (MRR), and loyalty coupons.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["ecommerce.order.paid.v1", "subscriptions.mrr.v1"],
+    "optionalIntegrations": ["accounting", "inventory"],
+    "entry": "/apps/ecommerce",
+    "permissions": ["ecommerce.view", "ecommerce.manage"]
+}

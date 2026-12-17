@@ -1,0 +1,29 @@
+# Dependencies
+/backend/vendor/
+/frontend/node_modules/
+/frontend/dist/
+/node_modules/
+
+# Environment & Local Databases
+.env
+/backend/.env
+/frontend/.env
+/frontend/.env.local
+/backend/database/*.sqlite
+/backend/database/*.sqlite-journal
+
+# Laravel Storage & Caches
+/backend/storage/logs/*.log
+/backend/storage/framework/cache/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/views/*
+/backend/bootstrap/cache/*.php
+!/backend/bootstrap/cache/.gitignore
+
+# Test & IDE artifacts
+/backend/.phpunit.result.cache
+/backend/.phpunit.cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

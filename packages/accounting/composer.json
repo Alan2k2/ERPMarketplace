@@ -1,0 +1,22 @@
+{
+    "name": "nubicus/accounting",
+    "description": "Nubicus Modular ERP Accounting Package: chart of accounts, immutable balanced double-entry journals, trial balance, and optional CRM integration.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "nubicus/platform-core": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nubicus\\Accounting\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Nubicus\\Accounting\\Infrastructure\\Providers\\AccountingServiceProvider"
+            ]
+        }
+    }
+}

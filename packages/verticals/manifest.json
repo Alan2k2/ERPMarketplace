@@ -1,0 +1,27 @@
+{
+    "id": "verticals",
+    "name": "Industry Verticals & POS",
+    "version": "1.0.0",
+    "sku": "APP-VERTICALS-POS-V1",
+    "description": "Wave 5 Industry Application Bundles, separate Country Localization Packs, Retail POS checkout, and 150-module ERP catalogue.",
+    "requires": {
+        "platform-core": "^1.0"
+    },
+    "provides": [
+        "verticals.bundles.v1",
+        "verticals.country_packs.v1",
+        "pos.sale.completed.v1"
+    ],
+    "optionalIntegrations": [
+        "accounting",
+        "inventory",
+        "crm"
+    ],
+    "entry": "/apps/verticals",
+    "permissions": [
+        "verticals.view",
+        "verticals.bundle.activate",
+        "verticals.country_pack.manage",
+        "pos.sale.create"
+    ]
+}

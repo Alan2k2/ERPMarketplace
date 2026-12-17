@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/education",
+    "description": "University, School & Campus SIS ERP: Student Admissions, Courses, Enrollment, and Tuition Fee Billing.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Education\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Education\\Infrastructure\\Providers\\EducationServiceProvider"] } }
+}

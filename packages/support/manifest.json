@@ -1,0 +1,12 @@
+{
+    "id": "support",
+    "name": "Customer Success & Warranty",
+    "version": "1.0.0",
+    "sku": "APP-CS-WARRANTY-V1",
+    "description": "Customer health scoring, renewal risk tracking, and end-to-end RMA warranty claims processing.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["support.health.v1", "support.warranty.v1"],
+    "optionalIntegrations": ["crm", "ecommerce", "fieldservice"],
+    "entry": "/apps/support",
+    "permissions": ["support.view", "support.manage"]
+}

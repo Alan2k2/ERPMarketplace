@@ -1,0 +1,12 @@
+{
+    "id": "itstudio",
+    "name": "IT Dev, App/Web & Cybersecurity",
+    "version": "1.0.0",
+    "sku": "APP-ITSTUDIO-CYBER-V1",
+    "description": "End-to-end IT company suite: Agile sprints & velocity, QA bug tracking, mobile/web release management, cybersecurity VAPT/CVE remediation, and client domains/SSL monitoring.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["itstudio.sprints.v1", "itstudio.bugs.v1", "itstudio.releases.v1", "itstudio.cybersecurity.v1", "itstudio.domains.v1"],
+    "optionalIntegrations": ["projects", "agency", "itsm", "billing", "crm"],
+    "entry": "/apps/itstudio",
+    "permissions": ["itstudio.view", "itstudio.manage"]
+}

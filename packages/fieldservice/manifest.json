@@ -1,0 +1,12 @@
+{
+    "id": "fieldservice",
+    "name": "Field Service & AMC",
+    "version": "1.0.0",
+    "sku": "APP-FIELDSERVICE-V1",
+    "description": "Technician dispatch scheduling, preventive maintenance, Annual Maintenance Contracts (AMC), and warranty claims.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["fieldservice.dispatch.v1", "fieldservice.amc.v1"],
+    "optionalIntegrations": ["crm", "assets"],
+    "entry": "/apps/fieldservice",
+    "permissions": ["fieldservice.view", "fieldservice.manage"]
+}

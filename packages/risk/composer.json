@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/risk",
+    "description": "Enterprise Risk Management (ERM), Risk Scoring Matrix, and Internal Controls Audit.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Risk\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Risk\\Infrastructure\\Providers\\RiskServiceProvider"] } }
+}

@@ -1,0 +1,12 @@
+{
+    "id": "travel",
+    "name": "Corporate Travel & Per-Diem",
+    "version": "1.0.0",
+    "sku": "APP-TRAVEL-V1",
+    "description": "Employee business travel authorization workflows, destination budgets, and per-diem expense logs.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["travel.requests.v1", "travel.perdiems.v1"],
+    "optionalIntegrations": ["hrms", "treasury", "accounting"],
+    "entry": "/apps/travel",
+    "permissions": ["travel.view", "travel.manage"]
+}

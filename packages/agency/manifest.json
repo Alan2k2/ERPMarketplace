@@ -1,0 +1,12 @@
+{
+    "id": "agency",
+    "name": "Digital Agency & Branding",
+    "version": "1.0.0",
+    "sku": "APP-AGENCY-BRAND-V1",
+    "description": "Complete digital marketing & branding agency suite: client Brand Kits & typography, social Content Calendar with client approval, Paid Media ROAS tracker, SEO keyword rankings, and Influencer campaigns.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["agency.brandkits.v1", "agency.content.v1", "agency.paidmedia.v1", "agency.seo.v1", "agency.influencers.v1"],
+    "optionalIntegrations": ["crm", "marketing", "projects", "billing", "dms"],
+    "entry": "/apps/agency",
+    "permissions": ["agency.view", "agency.manage"]
+}

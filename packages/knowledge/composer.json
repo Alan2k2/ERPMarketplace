@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/knowledge",
+    "description": "Enterprise Knowledge Base, Standard Operating Procedures (SOPs), Internal Wiki, and Company Intranet.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Knowledge\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Knowledge\\Infrastructure\\Providers\\KnowledgeServiceProvider"] } }
+}

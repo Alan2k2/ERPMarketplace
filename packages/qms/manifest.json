@@ -1,0 +1,12 @@
+{
+    "id": "qms",
+    "name": "Quality & CAPA (QMS)",
+    "version": "1.0.0",
+    "sku": "APP-QMS-CAPA-V1",
+    "description": "Non-Conformance Reports (NCR), Corrective & Preventive Actions (CAPA), and ISO internal quality audits.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["qms.ncr.v1", "qms.audits.v1"],
+    "optionalIntegrations": ["manufacturing", "ehs"],
+    "entry": "/apps/qms",
+    "permissions": ["qms.view", "qms.manage"]
+}

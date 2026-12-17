@@ -1,0 +1,12 @@
+{
+    "id": "logistics",
+    "name": "Fleet & Logistics (TMS)",
+    "version": "1.0.0",
+    "sku": "APP-LOGISTICS-TMS-V1",
+    "description": "Fleet vehicle registry, driver dispatch, freight shipments, routing, and proof of delivery (POD).",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["logistics.shipment.v1", "fleet.vehicle.v1"],
+    "optionalIntegrations": ["inventory", "assets"],
+    "entry": "/apps/logistics",
+    "permissions": ["logistics.view", "logistics.manage"]
+}

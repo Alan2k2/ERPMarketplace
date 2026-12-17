@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/printing",
+    "description": "Commercial & Packaging Printing ERP: Print Cost Estimator, Pre-Press Proofing, Press Floor Job Tickets, and Paper/Ink Substrates.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Printing\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Printing\\Infrastructure\\Providers\\PrintingServiceProvider"] } }
+}

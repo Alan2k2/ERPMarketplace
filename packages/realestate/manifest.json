@@ -1,0 +1,12 @@
+{
+    "id": "realestate",
+    "name": "Real Estate & Leasing",
+    "version": "1.0.0",
+    "sku": "APP-REALESTATE-V1",
+    "description": "Property & tenancy management: unit portfolio, commercial & residential leases, automated vacancy tracking, and rent roll.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["realestate.units.v1", "realestate.leases.v1", "realestate.rentroll.v1"],
+    "optionalIntegrations": ["accounting", "billing", "crm", "facility"],
+    "entry": "/apps/realestate",
+    "permissions": ["realestate.view", "realestate.manage"]
+}

@@ -1,0 +1,22 @@
+{
+    "name": "nubicus/inventory",
+    "description": "Nubicus Modular ERP Inventory & Procurement Package: items, warehouse bins, authoritative stock movement ledger, and purchase order goods receipt.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "nubicus/platform-core": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nubicus\\Inventory\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Nubicus\\Inventory\\Infrastructure\\Providers\\InventoryServiceProvider"
+            ]
+        }
+    }
+}

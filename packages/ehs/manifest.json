@@ -1,0 +1,12 @@
+{
+    "id": "ehs",
+    "name": "EHS & Sustainability ESG",
+    "version": "1.0.0",
+    "sku": "APP-EHS-ESG-V1",
+    "description": "Workplace health & safety incidents, corrective actions, and Scope 1/2/3 carbon ESG emissions tracking.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["ehs.incidents.v1", "esg.emissions.v1"],
+    "optionalIntegrations": ["assets", "manufacturing"],
+    "entry": "/apps/ehs",
+    "permissions": ["ehs.view", "ehs.manage"]
+}

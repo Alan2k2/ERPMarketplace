@@ -1,0 +1,12 @@
+{
+    "id": "healthcare",
+    "name": "Healthcare, Clinic & EMR",
+    "version": "1.0.0",
+    "sku": "APP-HEALTHCARE-EMR-V1",
+    "description": "Hospital & clinic management: patient MRN registry, OPD doctor appointments, and pharmacy prescription dispensing.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["healthcare.patients.v1", "healthcare.appointments.v1", "healthcare.pharmacy.v1"],
+    "optionalIntegrations": ["accounting", "billing", "inventory", "hrms"],
+    "entry": "/apps/healthcare",
+    "permissions": ["healthcare.view", "healthcare.manage"]
+}

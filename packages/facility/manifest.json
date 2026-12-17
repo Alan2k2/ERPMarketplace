@@ -1,0 +1,12 @@
+{
+    "id": "facility",
+    "name": "Facility & Visitors",
+    "version": "1.0.0",
+    "sku": "APP-FACILITY-V1",
+    "description": "Visitor check-in passes, office/room space reservations, and building energy/utility meter tracking.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["facility.visitors.v1", "facility.space.v1"],
+    "optionalIntegrations": ["assets"],
+    "entry": "/apps/facility",
+    "permissions": ["facility.view", "facility.manage"]
+}

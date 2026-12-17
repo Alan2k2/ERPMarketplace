@@ -1,0 +1,12 @@
+{
+    "id": "procurement",
+    "name": "Procurement & Suppliers",
+    "version": "1.0.0",
+    "sku": "APP-PROCUREMENT-V1",
+    "description": "Supplier onboarding & scoring, departmental purchase requisitions, RFQ tenders, and strategic sourcing.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["procurement.suppliers.v1", "procurement.rfq.v1"],
+    "optionalIntegrations": ["inventory", "accounting"],
+    "entry": "/apps/procurement",
+    "permissions": ["procurement.view", "procurement.manage"]
+}

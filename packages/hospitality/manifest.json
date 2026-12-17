@@ -1,0 +1,12 @@
+{
+    "id": "hospitality",
+    "name": "Hospitality & Hotel PMS",
+    "version": "1.0.0",
+    "sku": "APP-HOSPITALITY-PMS-V1",
+    "description": "Hotel & resort PMS: room inventory, guest reservations, check-in/check-out workflow, and automated housekeeping status.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["hospitality.rooms.v1", "hospitality.reservations.v1", "hospitality.housekeeping.v1"],
+    "optionalIntegrations": ["accounting", "billing", "hrms", "facility"],
+    "entry": "/apps/hospitality",
+    "permissions": ["hospitality.view", "hospitality.manage"]
+}

@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/realestate",
+    "description": "Real Estate & Property Leasing ERP: Property Units, Lease Agreements, Occupancy Tracking, and Monthly Rent Roll.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\RealEstate\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\RealEstate\\Infrastructure\\Providers\\RealEstateServiceProvider"] } }
+}

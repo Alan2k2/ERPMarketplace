@@ -1,0 +1,22 @@
+{
+    "name": "nubicus/verticals",
+    "description": "Nubicus Modular ERP Wave 5 Verticals: Industry Application Bundles, Country Localization Packs, Retail POS, and 150-Module Catalogue.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "nubicus/platform-core": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nubicus\\Verticals\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Nubicus\\Verticals\\Infrastructure\\Providers\\VerticalsServiceProvider"
+            ]
+        }
+    }
+}

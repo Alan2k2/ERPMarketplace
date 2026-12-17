@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/subcontract",
+    "description": "Construction Subcontractor Management, Running Account (RA) Progress Billing, Retention Holdbacks, and Heavy Equipment Logs.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Subcontract\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Subcontract\\Infrastructure\\Providers\\SubcontractServiceProvider"] } }
+}

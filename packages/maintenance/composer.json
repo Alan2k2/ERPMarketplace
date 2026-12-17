@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/maintenance",
+    "description": "Plant Maintenance & CMMS: Equipment Registry, Preventive Maintenance, and Breakdown Work Orders.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Maintenance\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Maintenance\\Infrastructure\\Providers\\MaintenanceServiceProvider"] } }
+}

@@ -1,0 +1,22 @@
+{
+    "name": "nubicus/platform-core",
+    "description": "Nubicus Modular ERP Platform Core SDK: multi-tenancy, identity, RBAC, marketplace lifecycle, outbox/inbox event fabric, and audit trail.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nubicus\\PlatformCore\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Nubicus\\PlatformCore\\Infrastructure\\Providers\\PlatformCoreServiceProvider"
+            ]
+        }
+    }
+}

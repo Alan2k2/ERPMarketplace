@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/marketing",
+    "description": "Marketing Campaigns, Audience Segments, and Customer NPS Surveys.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Marketing\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Marketing\\Infrastructure\\Providers\\MarketingServiceProvider"] } }
+}

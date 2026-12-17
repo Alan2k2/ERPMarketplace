@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/itstudio",
+    "description": "IT, Software, Mobile App, Web Development & Cybersecurity ERP: Agile Sprints, Bug Tracker, App/Web Releases, VAPT/CVE Audits, and Client Domains/SSL.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\ItStudio\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\ItStudio\\Infrastructure\\Providers\\ItStudioServiceProvider"] } }
+}

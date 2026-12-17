@@ -1,0 +1,26 @@
+{
+    "id": "accounting",
+    "name": "Accounting",
+    "version": "1.0.0",
+    "sku": "APP-ACCOUNTING-V1",
+    "description": "Chart of accounts, balanced double-entry journal posting, ledger, and trial balance reporting.",
+    "requires": {
+        "platform-core": "^1.0"
+    },
+    "provides": [
+        "accounting.journal.post.v1",
+        "accounting.ledger.read.v1"
+    ],
+    "optionalIntegrations": [
+        "crm",
+        "payroll",
+        "sales"
+    ],
+    "entry": "/apps/accounting",
+    "permissions": [
+        "accounting.view",
+        "accounting.account.manage",
+        "accounting.journal.post",
+        "accounting.report.view"
+    ]
+}

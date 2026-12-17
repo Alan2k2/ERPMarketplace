@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/hospitality",
+    "description": "Hospitality & Hotel PMS ERP: Room Inventory, Guest Reservations, Check-In/Out, and Housekeeping Dispatch.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Hospitality\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Hospitality\\Infrastructure\\Providers\\HospitalityServiceProvider"] } }
+}

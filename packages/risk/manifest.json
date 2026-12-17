@@ -1,0 +1,12 @@
+{
+    "id": "risk",
+    "name": "Enterprise Risk & Audit",
+    "version": "1.0.0",
+    "sku": "APP-ERM-RISK-V1",
+    "description": "Enterprise risk register with likelihood x impact scoring matrix, mitigation plans, and internal control effectiveness.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["risk.register.v1", "risk.controls.v1"],
+    "optionalIntegrations": ["legal", "ehs", "qms"],
+    "entry": "/apps/risk",
+    "permissions": ["risk.view", "risk.manage"]
+}

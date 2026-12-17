@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/treasury",
+    "description": "Banking, Treasury, Reconciliation, Budgets, and Expense Management.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Treasury\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Treasury\\Infrastructure\\Providers\\TreasuryServiceProvider"] } }
+}

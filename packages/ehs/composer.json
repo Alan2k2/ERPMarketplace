@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/ehs",
+    "description": "Health & Safety (EHS) Incidents, Inspections, and ESG Carbon Emissions Tracker.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Ehs\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Ehs\\Infrastructure\\Providers\\EhsServiceProvider"] } }
+}

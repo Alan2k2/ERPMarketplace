@@ -1,0 +1,12 @@
+{
+    "id": "subcontract",
+    "name": "Subcontractors & RA Billing",
+    "version": "1.0.0",
+    "sku": "APP-SUBCONTRACT-V1",
+    "description": "Trade subcontractor contracts, Running Account (RA) progress certificates with automatic retention holdback, and heavy plant/equipment site logs.",
+    "requires": { "platform-core": "^1.0" },
+    "provides": ["subcontract.vendors.v1", "subcontract.rabills.v1", "subcontract.equipment.v1"],
+    "optionalIntegrations": ["construction", "accounting", "procurement", "maintenance"],
+    "entry": "/apps/subcontract",
+    "permissions": ["subcontract.view", "subcontract.manage"]
+}

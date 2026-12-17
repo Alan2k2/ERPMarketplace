@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/facility",
+    "description": "Facility Management, Visitor Passes, Space Booking, and Energy Utilities.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Facility\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Facility\\Infrastructure\\Providers\\FacilityServiceProvider"] } }
+}

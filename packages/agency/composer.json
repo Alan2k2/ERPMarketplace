@@ -1,0 +1,9 @@
+{
+    "name": "nubicus/agency",
+    "description": "Digital Marketing & Branding Agency ERP: Brand Kits, Social Content Calendar, Paid Media ROAS, SEO Rankings, and Influencer Ops.",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.3", "nubicus/platform-core": "@dev" },
+    "autoload": { "psr-4": { "Nubicus\\Agency\\": "src/" } },
+    "extra": { "laravel": { "providers": ["Nubicus\\Agency\\Infrastructure\\Providers\\AgencyServiceProvider"] } }
+}
