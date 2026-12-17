@@ -1,4 +1,4 @@
-# Boltoni ERP Marketplace
+# ERP Marketplace
 
 **Boltoni ERP Marketplace** is a multi-tenant, modular Enterprise Resource Planning (ERP) SaaS platform built with a **Laravel 13 Modular Monolith** (**41 first-party local Composer packages**) and a **React 19 + TypeScript + Vite** lazy-loaded SPA shell.
 
