@@ -11,8 +11,8 @@ Artisan::command('inspire', function () {
 })->purpose('Display an inspiring quote');
 
 Artisan::command('boltoni:bootstrap-admins', function (RegisterWorkspace $registerWorkspace) {
-    $superEmail = trim((string) env('SUPER_ADMIN_EMAIL', ''));
-    $superPassword = (string) env('SUPER_ADMIN_PASSWORD', '');
+    $superEmail = trim((string) env('SUPER_ADMIN_EMAIL', 'admin@erpmarket.com'));
+    $superPassword = (string) env('SUPER_ADMIN_PASSWORD', 'Admin@123');
     $superName = trim((string) env('SUPER_ADMIN_NAME', 'Platform Super Admin')) ?: 'Platform Super Admin';
 
     if ($superEmail !== '' && $superPassword !== '') {
@@ -43,8 +43,8 @@ Artisan::command('boltoni:bootstrap-admins', function (RegisterWorkspace $regist
         $this->info("Super Admin ready: {$superEmail}");
     }
 
-    $devEmail = trim((string) env('DEVELOPER_EMAIL', ''));
-    $devPassword = (string) env('DEVELOPER_PASSWORD', '');
+    $devEmail = trim((string) env('DEVELOPER_EMAIL', 'dev@erpmarket.com'));
+    $devPassword = (string) env('DEVELOPER_PASSWORD', 'Dev@12345');
     $devName = trim((string) env('DEVELOPER_NAME', 'Platform Developer')) ?: 'Platform Developer';
 
     if ($devEmail !== '' && $devPassword !== '' && strcasecmp($devEmail, $superEmail) !== 0) {
