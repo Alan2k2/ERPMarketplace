@@ -1,6 +1,6 @@
 # ERP Marketplace
 
-**Boltoni ERP Marketplace** is a multi-tenant, modular Enterprise Resource Planning (ERP) SaaS platform built with a **Laravel 13 Modular Monolith** (**41 first-party local Composer packages**) and a **React 19 + TypeScript + Vite** lazy-loaded SPA shell.
+** ERP Marketplace** is a multi-tenant, modular Enterprise Resource Planning (ERP) SaaS platform built with a **Laravel 13 Modular Monolith** (**41 first-party local Composer packages**) and a **React 19 + TypeScript + Vite** lazy-loaded SPA shell.
 
 - **41 First-Party Composer Packages**: 1 mandatory foundation (`platform-core`) + **40 independently installable, code-split ERP applications**.
 - **600 Live Operational Sub-Modules (`#001`–`#600`)**: Only `platform-core` sub-modules (112) are active by default; installing an app unlocks its supporting sub-modules with **Table + 4-Stage Kanban**, **1-Click Auto-Fill Template**, **100 / Custom pagination**, and **CSV export**.
@@ -31,7 +31,7 @@ Laravel 13 Modular Monolith (Render Docker)
    └── Transactional Outbox / Idempotent Inbox Event Bus
 ```
 
-See [BOLTONI_ERP_TECHNICAL_ARCHITECTURE_AND_GUIDE.pdf](./BOLTONI_ERP_TECHNICAL_ARCHITECTURE_AND_GUIDE.pdf) and [BOLTONI_ERP_FEATURES_SUMMARY.md](./BOLTONI_ERP_FEATURES_SUMMARY.md) for the complete architecture diagrams, workflows, and API map.
+See [ERP_TECHNICAL_ARCHITECTURE_AND_GUIDE.pdf](./BOLTONI_ERP_TECHNICAL_ARCHITECTURE_AND_GUIDE.pdf) and [BOLTONI_ERP_FEATURES_SUMMARY.md](./BOLTONI_ERP_FEATURES_SUMMARY.md) for the complete architecture diagrams, workflows, and API map.
 
 ---
 
@@ -113,4 +113,4 @@ This repository includes [`frontend/vercel.json`](./frontend/vercel.json) with S
 ---
 
 ## License
-Proprietary — Boltoni ERP Marketplace.
+Proprietary — ERP Marketplace.
