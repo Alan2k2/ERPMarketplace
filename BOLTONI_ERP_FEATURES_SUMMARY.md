@@ -1,6 +1,6 @@
-# Boltoni ERP Marketplace — Complete System Summary, Functions & Features
+# ERP Marketplace — Complete System Summary, Functions & Features
 
-**Boltoni ERP Marketplace** is an enterprise-grade, multi-tenant Modular ERP SaaS platform built with a **Laravel 13 Modular Monolith** (41 first-party local Composer packages) and a **React 19 + TypeScript + Vite** lazy-loaded SPA shell styled in **Boltoni Crimson (`#E00000`)** and **Obsidian Carbon (`#0B0D12`)**.
+**ERP Marketplace** is an enterprise-grade, multi-tenant Modular ERP SaaS platform built with a **Laravel 13 Modular Monolith** (41 first-party local Composer packages) and a **React 19 + TypeScript + Vite** lazy-loaded SPA shell styled in **ERP Crimson (`#E00000`)** and **Obsidian Carbon (`#0B0D12`)**.
 
 ---
 
@@ -30,13 +30,13 @@ Every installable ERP application automatically mounts the **Universal Package P
 |---|---|
 | **Package Tasks & Follow-ups** | Create action items with priority (`low`, `medium`, `high`), assignee, completion checkboxes, and deletion. |
 | **Per-Package Approval Workflows** | Submit formal approval requests with optional dollar amounts, one-click **Approve / Reject**, approver tracking, and automatic topbar Notification Bell alerts. |
-| **KPI Goals & OKR Targets** | Configure measurable targets per package with animated Boltoni Crimson progress bars, `+10%` quick-increment, and deletion. |
+| **KPI Goals & OKR Targets** | Configure measurable targets per package with animated ERP Crimson progress bars, `+10%` quick-increment, and deletion. |
 | **Budgets & Spend Control** | Create cost-center budgets per package, log actual spend (`+10% Spend`), track utilization bars (`on_track` / `warning` / `over_budget`), and automatically trigger topbar Notification Bell alerts when over budget. |
 | **SLA & Escalation Tracker** | Log operational blockers with severity (`low`–`critical`) and target resolution hours, **Escalate** (auto-posts critical workspace alerts), and **Resolve** with timestamps. |
 | **Package Document & Policy Vault** | Attach SOPs, policies, contracts, certificates, and reports per package with one-click `+0.1` version bumps. |
 | **Outbound Event Webhooks** | Configure per-package webhook endpoints, run **Test Fire ⚡** with live delivery counters, and Pause/Resume triggers. |
 | **Live Package Health Score (0–100%)** | Real-time operational health indicator calculated from open tasks, pending approvals, over-budget lines, and escalated SLAs. |
-| **Boltoni AI Executive Brief** | Live AI readiness grade (`A+`–`At Risk`), automatic bottleneck & risk insights, and one-click **+ Auto-Create Task** remediation actions in every package. |
+| **ERP AI Executive Brief** | Live AI readiness grade (`A+`–`At Risk`), automatic bottleneck & risk insights, and one-click **+ Auto-Create Task** remediation actions in every package. |
 | **No-Code IF/THEN Automation Rules** | Build custom `WHEN / IF / THEN` rules (`Notify Bell`, `Create Task`, `Fire Webhook`, `Flag Audit`) with live **Simulate ▶** execution and trigger counters. |
 | **SOP Checklists & Runbooks** | Interactive operational checklists with 1-click **Month-End Sign-Off** & **ISO Audit Readiness** templates and live completion % progress bars. |
 | **Team Collaboration & @Mention Feed** | Threaded operational updates tagged as `update`, `decision`, `blocker`, or `handoff` with one-click **Pin 📌** and **Upvote 👍**. |
@@ -124,7 +124,7 @@ Every installable ERP application automatically mounts the **Universal Package P
 
 ### Executive Dashboard & Shell UX
 - **Split-Screen Auth UI**: Feature showcase, password visibility eye toggle, and Suspended Account Appeal Popup Modal (sends appeals straight to the Super Admin Dashboard).
-- **Command Center**: Live financial/CRM/HRMS/operations KPI cards, SVG financial analytics chart, One-Click **Load Sample Enterprise Data** (populates all 30 apps), **Activate Full ERP Suite (All 30 Apps)**, `+ Quick Create`, Dark/Light Theme toggle, **Boltoni Signature Scrollbars**, and live **Topbar Scroll-Progress Bar**.
+- **Command Center**: Live financial/CRM/HRMS/operations KPI cards, SVG financial analytics chart, One-Click **Load Sample Enterprise Data** (populates all 30 apps), **Activate Full ERP Suite (All 30 Apps)**, `+ Quick Create`, Dark/Light Theme toggle, **ERP Signature Scrollbars**, and live **Topbar Scroll-Progress Bar**.
 - **Global `Ctrl+K` Search**: Searches live records across **18+ database tables** spanning all ERP domains alongside the 150-module catalogue.
 - **Enterprise Notifications Center**: Pulsing topbar bell aggregating persisted workspace notifications + live operational alerts (IoT breaches, open QMS NCRs, pending PRs & package approvals, high ERM risks, offline CMMS assets, at-risk customer renewals, pending travel/leaves/invoices/outbox, and Super Admin appeals) with filter tabs (`All`, `Unread`, `Alerts`, `Audit Log`), Mark Read / Mark All Read, `+ Post Alert`, and floating live toast notifications.
 
