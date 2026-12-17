@@ -34,6 +34,39 @@ const THEME_PRESETS = [
   { name: 'Violet SaaS', primary: '#7C3AED', secondary: '#130F26', accent: '#EC4899' },
 ];
 
+export function applyFavicon(logoUrl: string) {
+  const trimmed = (logoUrl || '').trim();
+  if (!trimmed) return;
+
+  let mimeType = '';
+  const dataMatch = trimmed.match(/^data:([^;]+);/i);
+  if (dataMatch) {
+    mimeType = dataMatch[1];
+  } else if (/\.svg(\?.*)?$/i.test(trimmed)) {
+    mimeType = 'image/svg+xml';
+  } else if (/\.png(\?.*)?$/i.test(trimmed)) {
+    mimeType = 'image/png';
+  } else if (/\.ico(\?.*)?$/i.test(trimmed)) {
+    mimeType = 'image/x-icon';
+  } else if (/\.jpe?g(\?.*)?$/i.test(trimmed)) {
+    mimeType = 'image/jpeg';
+  } else if (/\.webp(\?.*)?$/i.test(trimmed)) {
+    mimeType = 'image/webp';
+  }
+
+  document.querySelectorAll('link[rel="icon"], link[rel="shortcut icon"], link[rel="apple-touch-icon"]').forEach((el) => el.remove());
+
+  for (const rel of ['icon', 'shortcut icon', 'apple-touch-icon']) {
+    const link = document.createElement('link');
+    link.rel = rel;
+    if (mimeType && rel !== 'apple-touch-icon') {
+      link.type = mimeType;
+    }
+    link.href = trimmed;
+    document.head.appendChild(link);
+  }
+}
+
 export function BrandingCmsEditor() {
   const qc = useQueryClient();
   const [form, setForm] = useState<PlatformBranding | null>(null);
@@ -55,6 +88,7 @@ export function BrandingCmsEditor() {
       apiRequest<{ data: PlatformBranding }>('/api/v1/super-admin/branding', { method: 'POST', body: payload }),
     onSuccess: (res) => {
       setForm(res.data);
+      applyFavicon(res.data.logo_url);
       setNotice('Branding & Login Page CMS published live across the entire platform!');
       qc.invalidateQueries({ queryKey: ['public', 'branding'] });
     },
@@ -64,6 +98,7 @@ export function BrandingCmsEditor() {
     mutationFn: () => apiRequest<{ data: PlatformBranding }>('/api/v1/super-admin/branding/reset', { method: 'POST' }),
     onSuccess: (res) => {
       setForm(res.data);
+      applyFavicon(res.data.logo_url);
       setNotice('Restored default Boltoni ERP branding & CMS copy.');
       qc.invalidateQueries({ queryKey: ['public', 'branding'] });
     },
@@ -79,7 +114,9 @@ export function BrandingCmsEditor() {
     const reader = new FileReader();
     reader.onload = () => {
       if (typeof reader.result === 'string') {
-        setForm((prev) => (prev ? { ...prev, logo_url: reader.result as string } : prev));
+        const dataUrl = reader.result;
+        setForm((prev) => (prev ? { ...prev, logo_url: dataUrl } : prev));
+        applyFavicon(dataUrl);
       }
     };
     reader.readAsDataURL(file);

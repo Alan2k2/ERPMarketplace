@@ -60,7 +60,7 @@ import { ApiError, apiRequest, setMemoryToken } from './lib/api';
 import { appRegistry } from './appRegistry';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { AuditSecurityCenter } from './components/AuditSecurityCenter';
-import type { PlatformBranding } from './components/BrandingCmsEditor';
+import { applyFavicon, type PlatformBranding } from './components/BrandingCmsEditor';
 import { DeveloperConsole } from './components/DeveloperConsole';
 import { ModuleWorkspace } from './components/ModuleWorkspace';
 import { PackageToolkit } from './components/PackageToolkit';
@@ -342,6 +342,12 @@ export default function App() {
     if (brand.primary_color) root.style.setProperty('--brand-red', brand.primary_color);
     if (brand.secondary_color) root.style.setProperty('--sidebar-bg', brand.secondary_color);
     if (brand.accent_color) root.style.setProperty('--accent-color', brand.accent_color);
+    if (brand.logo_url) applyFavicon(brand.logo_url);
+    if (brand.brand_name) {
+      document.title = brand.brand_subtitle
+        ? `${brand.brand_name} — ${brand.brand_subtitle}`
+        : brand.brand_name;
+    }
     if (brand.font_family) {
       if (brand.font_family !== 'System UI') {
         const id = 'boltoni-google-font';
